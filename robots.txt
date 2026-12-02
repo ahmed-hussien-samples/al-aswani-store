@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /admin.html
-Sitemap: https://ahmed-hussien-samples.github.io/al-aswani-store/sitemap.xml
